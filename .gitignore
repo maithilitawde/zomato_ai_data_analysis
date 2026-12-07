@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# --- Project-specific ---
+# Credentials
+Creds/
+profiles.yml
+.user.yml
+
+# Large data / generated files
+data/
+*.csv
+*.parquet
+
+# Airflow logs
+airflow/logs/
+
+# macOS / editor
+.DS_Store
+.vscode/
+EOF
