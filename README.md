@@ -84,6 +84,3 @@ reload_raw ──► dbt_build_core ──► enrich_reviews ──► dbt_build
 
 Credentials and raw data are excluded from this repo.
 
-## Acknowledgement
-
-Built by following [Darshil Parmar's "Zomato AI Data Analytics" tutorial](https://youtu.be/kYwaNMQ3XT8), implemented with Google Gemini as the LLM provider.
